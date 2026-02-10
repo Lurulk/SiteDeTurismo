@@ -1,0 +1,32 @@
+caption{
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+    background-color: aqua;
+}
+.title-names{
+    background-color: cadetblue;
+}
+td{
+     border: 1px solid black;
+     padding: 5px;
+     text-align: center;
+ }
+.normal-names{
+    background-color: aquamarine;
+}
+li{
+    background-color: darkgoldenrod;
+}
+h3{
+    background-color: darkorange;
+}
+p{
+    background-color: chartreuse;
+}
+h2{
+    background-color: greenyellow;
+}
+h1{
+    background-color: forestgreen;
+}
